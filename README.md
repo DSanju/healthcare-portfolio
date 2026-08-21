@@ -41,7 +41,7 @@ To rebuild the database after re-downloading or modifying the raw CSVs:
 
 ## Workflow going forward
 
-1. Pick a question from the "Your turn" list at the bottom of the notebook (or one of your own).
+1. Pick a question from the "Follow up questions" list at the bottom of the notebook (or one of your own).
 2. Write the SQL as a new file in `sql/`, e.g. `sql/03_chronic_disease_prevalence.sql`.
 3. Load it in a notebook cell with `run_sql_file("03_chronic_disease_prevalence.sql")`.
 4. Summarize/visualize with pandas + matplotlib/seaborn.
